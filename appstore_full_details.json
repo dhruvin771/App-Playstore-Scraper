@@ -1,0 +1,204 @@
+{
+  "core_identifiers": {
+    "app_id": "993090598",
+    "bundle_id": "com.gametion.ludo",
+    "url": "https://apps.apple.com/in/app/ludo-king/id993090598"
+  },
+  "basic_info": {
+    "name": "Ludo King",
+    "subtitle": "Recall your childhood\u202a!\u202c",
+    "developer_name": "GAMETION GLOBAL TECHNOLOGIES PTE LIMITED",
+    "developer_id": "1670391665",
+    "developer_url": "https://apps.apple.com/us/developer/gametion-global-technologies-pte-limited/id1670391665?uo=4"
+  },
+  "categories": {
+    "primary_category": "Games",
+    "primary_category_id": 6014,
+    "all_categories": [],
+    "category_ids": []
+  },
+  "pricing": {
+    "price": 0.0,
+    "formatted_price": "Free",
+    "currency": "USD",
+    "has_in_app_purchases": true,
+    "in_app_purchases": [
+      {
+        "name": "King Pass+ (No Ads & More)",
+        "price": "\u20b9\u00a099",
+        "price_value": 99.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Get 10K Coins & 20 Diamonds",
+        "price": "\u20b9\u00a09",
+        "price_value": 9.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Get 10K Coins & 20 Diamonds",
+        "price": "\u20b9\u00a029",
+        "price_value": 29.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Buy 50K Game Coins",
+        "price": "\u20b9\u00a0179",
+        "price_value": 179.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Buy 1L Game Coins",
+        "price": "\u20b9\u00a0269",
+        "price_value": 269.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Buy 10K Game Coins",
+        "price": "\u20b9\u00a089",
+        "price_value": 89.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Voice Chat: 3 Days Unlimited",
+        "price": "\u20b9\u00a029",
+        "price_value": 29.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Spin and Get Premium Rewards",
+        "price": "\u20b9\u00a0149",
+        "price_value": 149.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Get 10 Spins",
+        "price": "\u20b9\u00a09",
+        "price_value": 9.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      },
+      {
+        "name": "Buy 5L Game Coins",
+        "price": "\u20b9\u00a0549",
+        "price_value": 549.0,
+        "currency": "USD",
+        "type": "unknown",
+        "description": null
+      }
+    ]
+  },
+  "version_info": {
+    "current_version": "8.8.367",
+    "version_date": "2025-10-19 08:37:48+00:00",
+    "release_notes": "Bug Fixes",
+    "version_history": [
+      {
+        "version": "8.8.367",
+        "release_notes": "Version 8.8.367",
+        "release_date": "2025-10-19T00:00:00.000Z"
+      }
+    ],
+    "version_history_count": 1,
+    "initial_release_date": "2016-02-20 21:07:16+00:00",
+    "last_updated": null
+  },
+  "content": {
+    "description": "*THIS IS OFFICIAL LUDO KING\u00ae GAME\n\n1 Billion Downloads!\n\nVoice chat available.\n\nMost popular Ludo game. A first Ludo game of its kind available on mobile since 2016!\n\nLudo King\u00ae is board game played between friends, family & kids. \n* 2/3/4/5/6 Players online Ludo game mode available\n* 2/3/4 Players Snakes and Ladders game mode available\n* 8 Players tournament available\n* Lucky dice available\n* New Ludo season released each month\n* Play daily goals and get free dice, coins and diamonds\n* New Quick Ludo Mode available\n* New Mode MASK MODE available\n* Voice Chat available\n\nLudo King is the modern version of the royal game of Parchisi, a game played between Indian kings and queens in ancient times. Roll the dice to play and move your tokens to reach the center of the board. Beat the other players to become the Ludo King. Play this dice game Ludo King. Best casual game in board games.\n\nLudo King follows the traditional rules and the old school look of the Ludo game. The game has evolved throughout the centuries to come to your mobile phone. Just like the kings and queens of India\u2019s golden age, your fate depends on the roll of the dice and your strategy of effectively moving the tokens.\n\nLudo has different names in different regions and countries like Fia, Fia-spel (Fia the game), Le Jeu de Dada (The Game of Dada), Non t'arrabbiare, Fia med knuff (Fia with push), C\u1edd c\u00e1 ng\u1ef1a, Uckers, Griniaris, Petits Chevaux (Little Horses), Ki nevet a v\u00e9g\u00e9n, \u0628\u0631\u0633\u064a (Barjis/Barjees). People also misspell Ludo as Loodo, Lido, Lado, Ledo, Leedo, Laado, or Lodo. \n\nLudo's versions are Trouble, Sorry, Aeroplane chess, Chopat, Chaupur, Pachisi or Parcheesi.\n\nFeatures of Ludo King:\n\u2022\tNo internet connection required! Play against the computer.\n\u2022\tPlay with your family and friends through Local and Online Multiplayer.\n\u2022\tPlay with 2 to 6 Players in Local Multiplayer Mode.\n\u2022\tInvite and challenge your Facebook Friends in a Private Game Room and beat them to become Ludo King.\n\u2022\tPlay with world players and make them your buddies.\n\u2022\tPrivate Chat with your Facebook friends & Buddies.\n\u2022\tPlay Snake and Ladders on 7 different gameboards.\n\u2022\tSimple rules which can be followed by players of all ages.\n\nPlay the game of Kings with your family and friends. While the gameplay might seem simple at first, the game is immensely enjoyable and challenging. It\u2019s fun for the whole family; You\u2019ll be playing this one for hours. Try to beat your opponents and compete for the highest scores on the leaderboards.\n\nHow to play Ludo King:\nThe objective of the game is pretty straightforward; each player gets 4 tokens, these tokens must make a full turn of the board and then make it to the finish line. Whoever gets all four tokens to the end first is the winner. However, each move can only be made based on the number decided by casting a six-sided die, and each token can only move out of their home by casting a six. Additionally, the competition factor of the games is upped by the fact that while moving if another player\u2019s token lands on the same square as your token, then your token will automatically be sent back home and you\u2019ll need to roll a six again.\n\nAnother nostalgic game similar in structure is Snakes and Ladders. Ludo King now incorporates this classic game as a whole new level. The objective of the game is simple: you start on 1 and you have to be the first one to make it to 100. However, you can only move the same number of tiles as the number you roll on a die. As the name suggests, the board is also littered with snakes and ladders. If you land on the same tile as the beginning of a ladder, then you can take the ladder as a shortcut and move on up. But if you land on the mouth of a snake, then down you go to its tail. A game of ups and down, Snakes and Ladders has been a favorite for generations; and now you can play it too, with Ludo King.\n\nPrivacy Policy:\nhttps://gametionglobal.com/privacypolicy.htm\n\nTerms of Service:\nhttps://gametionglobal.com/terms.htm",
+    "content_rating": "4+",
+    "content_advisories": []
+  },
+  "languages": {
+    "language_codes": [
+      "EN"
+    ],
+    "languages": [
+      "English"
+    ]
+  },
+  "ratings": {
+    "average_rating": 3.7534,
+    "rating_count": 18187,
+    "average_rating_current_version": 3.7534,
+    "rating_count_current_version": 18187,
+    "rating_distribution": null,
+    "reviews": [],
+    "reviews_count": 0,
+    "note": "Reviews may be limited due to dynamic JavaScript loading. Full reviews require browser automation."
+  },
+  "media": {
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/2a/51/252a5154-5817-998e-40bb-d34beb924c12/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon_urls": {},
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/a5/5a/9ea55a54-6362-0400-fe2a-3402a541d7e1/91b3084c-b634-4371-9340-f878a6c812c0_5.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/8d/8d/358d8d9d-c359-3f58-86da-2abfd48388b7/899e048a-77a8-43c1-95c1-59dd854efa78_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/40/87/6c4087dd-e2a9-27f8-7c3b-875e64afea64/346c864a-c883-4314-aaae-680d7780b09e_3.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/68/24/0d6824f6-d2d1-cafd-251b-43fb690a1f1f/f1ff3fa8-68d2-4fc9-aaa6-468789440619_1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/c6/c7/94c6c7eb-3c6b-7f7a-0d6b-f85a1c9a9b51/5a35ae39-cf7c-4c2b-bb99-7a7463e949f8_7.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/0f/e2/d40fe222-e4d8-131a-c790-290620ae7e77/32f7d7bf-b3a2-4412-b537-7ce9907545df_10.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/93/9b/94939b2e-3f64-adfc-310e-43fdf99b8719/3eef19b8-7a14-4ac5-9885-9e19014b28b0_4.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/cf/00/dccf00ce-468e-ed6e-8eb8-03e9835a1d75/303a7fc0-56c1-41bb-b691-37a98541167f_6.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/76/ed/0d76edf8-200a-752d-bf2e-74ac8153aab6/6b1386aa-0ed6-4fa0-ad53-602745e06447_9.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/a0/cc/a3a0ccc8-10ca-934d-d727-05baa7c0286d/cd6ee684-1120-4695-bdbe-f1a5e7a46565_8.jpg/392x696bb.jpg"
+    ],
+    "ipad_screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/09/e4/7a09e409-e160-a4ef-5846-f7ae77649b66/da89c4f6-b472-4b49-bf27-45c178a554b5_5.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/f3/5f/95f35f15-80c1-d3c6-fab1-447c13b258c8/1961109c-598b-4b06-8591-d581b0b5ccfe_2.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/e4/20/c7e42051-dd1c-f23d-390f-d22d4eed2a54/80b01a66-126b-4ff4-bc83-b7e9a8d03865_3.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/f7/de/68f7de5f-e64f-1b39-5781-ac644d83c77c/66963015-64aa-443d-9844-f8568bd7137b_1.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/d9/2c/24d92c14-7b47-f83d-754d-5551cf525015/19f8b36b-f817-4c55-853d-e18b4fd745ef_7.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/4a/89/624a8903-428a-cf7b-b08c-342fc8914310/0c7c55e7-12bc-4dd7-8063-73da10eb721c_10.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/af/33/f5af3364-c4b2-f350-7e15-16ddad79547c/81058066-8d00-4b37-927f-c22547a15387_4.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/ea/b4/50eab424-bbe5-129f-909b-10e4331b7469/d472ee29-38df-4b90-930f-4e07ec85151c_6.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/c7/61/96c761b3-092f-596d-624b-83cfa6673433/3255485a-7ff5-4803-8d4b-8e071d06d3f4_9.jpg/576x768bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/6b/cf/d76bcf4e-f1fd-eb70-5ea2-4afe266a66ef/c3ddda80-1dfb-48ad-a180-841e729823c1_8.jpg/576x768bb.jpg"
+    ]
+  },
+  "support_links": {
+    "app_support_url": "http://gametionglobal.com/contact.htm",
+    "privacy_policy_url": "http://gametionglobal.com/privacypolicy.htm",
+    "developer_website_url": "http://gametionglobal.com/",
+    "support_url": null,
+    "marketing_url": null
+  },
+  "technical": {
+    "file_size_bytes": 268338176,
+    "file_size_formatted": null,
+    "minimum_os_version": "15.0",
+    "supported_devices": []
+  },
+  "features": {
+    "features_list": [],
+    "is_game_center_enabled": false,
+    "is_vpp_device_based_licensing_enabled": false
+  },
+  "privacy": null,
+  "related_content": {
+    "developer_apps": [],
+    "similar_apps": [],
+    "rankings": {}
+  },
+  "metadata": {
+    "data_source": "combined",
+    "extracted_at": "2025-11-02 06:03:15.444919+00:00",
+    "extraction_method": "complete",
+    "extraction_duration_seconds": 0.0
+  }
+}

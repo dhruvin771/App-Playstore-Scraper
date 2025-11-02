@@ -1,0 +1,5 @@
+gplay-scraper
+apple-appstore-metadata-extractor
+beautifulsoup4
+aiohttp
+lxml
